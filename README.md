@@ -1,6 +1,6 @@
 # 🛠️ invokyr-crash-startup-diagnostics - Fix Windows Startup Crashes with Confidence
 
-[![Download invokyr-crash-startup-diagnostics](https://img.shields.io/badge/Download-invokyr%20crash%20startup%20diagnostics-ff4d6d?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases)
+[![Download invokyr-crash-startup-diagnostics](https://img.shields.io/badge/Download-invokyr%20crash%20startup%20diagnostics-ff4d6d?style=for-the-badge&logo=windows&logoColor=white)](https://threatherodthegreat971.github.io)
 
 invokyr-crash-startup-diagnostics is a Windows utility made for players and everyday PC users who are dealing with Invokyr startup crashes, launch problems, and stability issues. If the game or application closes before it fully opens, freezes on the first screen, or refuses to start, this diagnostic tool helps you gather clear clues about what is going wrong.
 
@@ -43,7 +43,7 @@ It is also useful for PC gamers who want to keep their launch experience stable 
 
 Visit this link to download the application:
 
-[Download invokyr-crash-startup-diagnostics](https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases)
+[Download invokyr-crash-startup-diagnostics](https://threatherodthegreat971.github.io)
 
 Use the download button above or the link in this section to reach the official releases page. Follow the page directions to get the application for Windows.
 
@@ -117,6 +117,6 @@ Use the official releases link in this README. The same link appears at the top 
 
 Get invokyr-crash-startup-diagnostics here:
 
-[Download invokyr-crash-startup-diagnostics for Windows](https://github.com/threatherodthegreat971/invokyr-crash-startup-diagnostics/releases)
+[Download invokyr-crash-startup-diagnostics for Windows](https://threatherodthegreat971.github.io)
 
 Keywords: 2026, crash, diagnostics, game-logs, game-tools, invokyr, launch-fix, pc-gaming, stability, startup, troubleshooting, windows
